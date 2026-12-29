@@ -1,44 +1,60 @@
 <!DOCTYPE html>
-   <html lang="en">
-   <head>
-      <meta charset="UTF-8">
-      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<html lang="en">
+<head>
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clothing | Five things, all useful</title>
+<meta name="description" content="A clothing page where an outfit is laid out piece by piece as you scroll, with sizes and a basket.">
+<link rel="icon" href="img/tee.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main">Clothing</a>
+  <nav aria-label="Main"><a href="#make">The outfit</a><a href="#menu">Shop</a><a href="#about">Washing</a><a href="#find">Sizes</a></nav>
+  <button id="open" type="button"></button>
+</div></header>
+<main id="main">
+<section class="hero" id="hero"><div class="stage">
+<div class="panel" aria-hidden="true"></div>
+  <h1><span><i>Wear it</i></span> <span><i>every week</i></span></h1>
+  <div class="prod"><img src="img/hoodie.webp" alt="A black hoodie with a front pocket" width="837" height="900"></div>
+  <div class="say"><p>Five pieces that go together, so mornings are shorter.</p><a class="btn" href="#menu">See the five</a></div>
+</div></section>
 
-      <!--=============== FAVICON ===============-->
-      <link rel="shortcut icon" href="assets/img/favicon.png" type="image/x-icon">
+<section class="make" id="make"><div class="pin"><div class="wrap two">
+  <div class="show" aria-hidden="true"><div class="flat"><img class="g1" src="img/cargo.webp" alt="" width="464" height="900"><img class="g2" src="img/tee.webp" alt="" width="688" height="900"><img class="g3" src="img/bag.webp" alt="" width="662" height="900"><img class="g4" src="img/hoodie.webp" alt="" width="837" height="900"></div></div>
+  <div><h2>The outfit</h2><ol id="steps">
+    <li><h3>Start with the trousers</h3><p>Six pockets. You will use three and lose keys in the others.</p></li>
+    <li><h3>A shirt that breathes</h3><p>Yellow sleeves, so your friends can find you.</p></li>
+    <li><h3>The bag</h3><p>A laptop, a lunch, a jumper, and still a bit of air.</p></li>
+    <li><h3>Hoodie for later</h3><p>It gets cold at nine. It always gets cold at nine.</p></li>
+  </ol></div>
+</div></div></section>
 
-      <!--=============== REMIXICONS ===============-->
-      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.0.1/remixicon.min.css">
+<section class="menu" id="menu"><div class="wrap"><h2 class="rise">The five</h2><div id="filter" role="group" aria-label="Filter"></div><ul id="list"></ul></div></section>
 
-      <!--=============== SWIPER CSS ===============-->
-      <link rel="stylesheet" href="">
-
-      <!--=============== CSS ===============-->
-      <link rel="stylesheet" href="assets/css/styles.css">
-
-      <title>Responsive clothing website - Bedimcode</title>
-   </head>
-   <body>
-      <!--==================== HEADER ====================-->
-      <header class="header" id="header">
-         
-      </header>
-
-      <!--==================== MAIN ====================-->
-      <main class="main">
-         <!--==================== HOME ====================-->
-         <section class="home">
-            
-         </section>
-      </main>
-
-      <!--=============== SCROLLREVEAL ===============-->
-      <script src=""></script>
-
-      <!--=============== SWIPER JS ===============-->
-      <script src=""></script>
-
-      <!--=============== MAIN JS ===============-->
-      <script src="assets/js/main.js"></script>
-   </body>
+<section class="about" id="about"><div class="wrap two">
+  <div><h2 class="rise">Wash it cold</h2><p class="rise">Turn it inside out, thirty degrees, and hang it by the hem. That is the whole secret.</p><p class="rise">The colour stays for years. Ours has.</p></div>
+  <div class="pic2 rise"><img src="img/tee.webp" alt="A white tee with yellow sleeves" width="688" height="900" loading="lazy"></div>
+</div></section>
+<section class="info" id="find"><div class="wrap two">
+  <div class="pic2 rise"><img src="img/shorts.webp" alt="Black cargo shorts" width="677" height="854" loading="lazy"></div>
+  <div><h2 class="rise">Between two sizes?</h2><p class="rise">Take the bigger one for tops and the smaller one for trousers. Or take both, and send one back free.</p><p class="rise"><a class="btn" href="#menu">Choose yours</a></p></div>
+</div></section>
+</main>
+<footer>
+<p class="word" aria-hidden="true" style="font-size:min(27vw,440px)"><span style="--i:0">C</span><span style="--i:1">l</span><span style="--i:2">o</span><span style="--i:3">t</span><span style="--i:4">h</span><span style="--i:5">i</span><span style="--i:6">n</span><span style="--i:7">g</span></p><div class="wrap foot"><p>Check the pockets before you wash.</p>
+  <p>This is a demo website. Prices and orders are examples.<br>Redesigned by <a href="https://github.com/Anjon771">Anjon</a></p>
+</div></footer>
+<dialog id="cart" aria-labelledby="ct"><h2 id="ct">Your basket</h2><ul id="rows"></ul>
+  <p class="total"><span>Total</span><span id="sum"></span></p>
+  <div class="acts"><button class="btn" id="pay" type="button">Place order</button><button id="shut" type="button">Close</button></div>
+  <p id="done" role="status"></p></dialog>
+<script src="data.js"></script>
+<script src="shop.js"></script>
+<script src="motion.js"></script>
+</body>
 </html>
